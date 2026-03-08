@@ -1,0 +1,8 @@
+# EXTRA beyond stock AI requirements
+crewai[tools]>=0.108.0,<1.0.0
+
+pyyaml>=6.0
+typing-extensions>=4.5.0
+
+# Optional: safety + execution isolation (only if using code_execution_mode="safe")
+docker>=6.1.3

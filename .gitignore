@@ -1,0 +1,28 @@
+# Environment files
+.env
+*.env
+
+# Virtual environment
+.venv/
+**/.venv/
+
+# Python cache
+__pycache__/
+*.pyc
+
+# Output folders anywhere
+output/
+**/output/
+
+# Common generated folders
+dist/
+build/
+**/dist/
+**/build/
+
+# Logs
+*.log
+
+# IDE
+.vscode/
+.idea/

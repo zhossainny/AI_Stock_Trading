@@ -1,0 +1,23 @@
+# Core dependencies
+pydantic==2.11.5
+python-dotenv==1.1.0
+gradio==5.33.1
+pandas==2.3.0
+plotly==6.1.2
+polygon-api-client==1.14.6
+requests==2.32.4
+uvicorn==0.34.3   # needed for websocket server runs
+
+# AutoGen Agents framework (provides `agents`)
+autogen-agentchat==0.6.1
+autogen-core==0.6.1
+autogen-ext==0.6.1
+
+# OpenAI SDK
+openai==1.85.0
+
+# MCP protocol support
+mcp==1.9.3
+
+openai-agents
+
